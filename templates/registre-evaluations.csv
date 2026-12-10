@@ -1,0 +1,4 @@
+run_id,date,version_pipeline,version_pack_metier,corpus,empreinte_corpus,appels_test,systeme,intention_juste,f1_entites,erreurs_critiques,completude,erreurs_ecrites_wer20,latence_p95_ms,criteres_atteints,decision,commentaire
+eval-2026-11-03-01,2026-11-03,1.0.0,exemple-location-1.0.0,data/synthetic/calls.jsonl,2d189c2548ec,96,sans_ia,0.341,0.146,0.121,,,,,baseline,
+eval-2026-11-03-01,2026-11-03,1.0.0,exemple-location-1.0.0,data/synthetic/calls.jsonl,2d189c2548ec,96,regles,0.89,0.983,0.021,1.0,,,,baseline,
+eval-2026-11-03-01,2026-11-03,1.0.0,exemple-location-1.0.0,data/synthetic/calls.jsonl,2d189c2548ec,96,modele,0.956,0.983,0.024,1.0,0.03,3.9,5/5,référence,"corpus synthétique : valide la méthode, pas la performance réelle"

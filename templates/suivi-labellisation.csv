@@ -1,0 +1,3 @@
+call_id,date_appel,lot,annotateur_a,annotateur_b,intention_a,intention_b,accord_intention,entites_a_arbitrer,arbitre,statut,date_validation,commentaire
+call_4ddadae016e90f363086,2026-06-14,lot-01,annot_01,annot_02,reservation,reservation,oui,0,,valide,2026-06-20,
+call_9b1e07c2a4f35d6e8a10,2026-06-14,lot-01,annot_01,annot_02,devis,reservation,non,2,arbitre_01,arbitre,2026-06-21,Demande de prix puis réservation : intention principale retenue = reservation

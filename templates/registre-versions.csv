@@ -1,0 +1,7 @@
+date,version_pipeline,composant,version_composant,type_changement,motif,run_evaluation,resultat_vs_precedent,valide_par
+2026-11-03,1.0.0,asr,reference-transcript-1.0.0,creation,Transcriptions fournies (pas de moteur ASR dans le canon),eval-2026-11-03-01,version initiale,responsable-technique
+2026-11-03,1.0.0,nlu,nlu-naive-bayes-1.0.0,creation,Classifieur appris comparé à la baseline règles,eval-2026-11-03-01,version initiale,responsable-technique
+2026-11-03,1.0.0,rules,rules-fr-1.0.0,creation,Mots-clés et indices de rôle du pack métier,eval-2026-11-03-01,version initiale,responsable-technique
+2026-11-03,1.0.0,pii_masking,pii-fr-1.0.0,creation,Masquage téléphone e-mail nom adresse IBAN carte,eval-2026-11-03-01,version initiale,responsable-technique
+2026-11-03,1.0.0,domain,exemple-location-1.0.0,creation,Pack métier fictif (location de véhicules),eval-2026-11-03-01,version initiale,responsable-metier
+2026-11-03,1.0.0,seuils,overall=0.75 critical_entity=0.80 field=0.70,creation,Seuils du write-back,eval-2026-11-03-01,version initiale,responsable-metier

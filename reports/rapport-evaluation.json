@@ -1,0 +1,642 @@
+{
+  "pipeline_version": "1.0.0",
+  "domain_version": "exemple-location-1.0.0",
+  "corpus_fingerprint": "2d189c2548ec",
+  "evaluation": {
+    "corpus": {
+      "calls": 240,
+      "train": 144,
+      "test": 96
+    },
+    "models": {
+      "nlu": "nlu-naive-bayes-1.0.0+72f6fb1c43"
+    },
+    "systems": {
+      "sans_ia": {
+        "nlu": {
+          "n": 91,
+          "intent": {
+            "accuracy": 0.34065934065934067,
+            "macro_f1": 0.39903152403152403,
+            "macro_recall": 0.42970695970695977,
+            "per_class": {
+              "reservation": {
+                "precision": null,
+                "recall": 0.0,
+                "f1": null,
+                "support": 27
+              },
+              "devis": {
+                "precision": 1.0,
+                "recall": 0.32,
+                "f1": 0.48484848484848486,
+                "support": 25
+              },
+              "modification": {
+                "precision": 1.0,
+                "recall": 0.6153846153846154,
+                "f1": 0.761904761904762,
+                "support": 13
+              },
+              "incident": {
+                "precision": 1.0,
+                "recall": 0.14285714285714285,
+                "f1": 0.25,
+                "support": 7
+              },
+              "reclamation": {
+                "precision": 1.0,
+                "recall": 0.5,
+                "f1": 0.6666666666666666,
+                "support": 10
+              },
+              "information": {
+                "precision": 0.13043478260869565,
+                "recall": 1.0,
+                "f1": 0.23076923076923078,
+                "support": 9
+              }
+            },
+            "n": 91
+          },
+          "entities": {
+            "per_type": {
+              "date": {
+                "precision": 0.3333333333333333,
+                "recall": 0.049586776859504134,
+                "f1": 0.08633093525179857,
+                "support": 121
+              },
+              "lieu": {
+                "precision": null,
+                "recall": 0.0,
+                "f1": null,
+                "support": 108
+              },
+              "montant": {
+                "precision": 0.0,
+                "recall": 0.0,
+                "f1": 0.0,
+                "support": 100
+              },
+              "passagers": {
+                "precision": null,
+                "recall": 0.0,
+                "f1": null,
+                "support": 32
+              },
+              "reference": {
+                "precision": 1.0,
+                "recall": 0.12903225806451613,
+                "f1": 0.2285714285714286,
+                "support": 31
+              },
+              "vehicule": {
+                "precision": 1.0,
+                "recall": 0.5192307692307693,
+                "f1": 0.6835443037974684,
+                "support": 52
+              }
+            },
+            "micro": {
+              "precision": 0.578125,
+              "recall": 0.08333333333333333,
+              "f1": 0.14566929133858267,
+              "support": 444
+            }
+          },
+          "critical": {
+            "predicted": 33,
+            "wrong": 4,
+            "error_rate": 0.12121212121212122,
+            "missed": 323,
+            "miss_rate": 0.9817629179331308
+          },
+          "crm_field_recall": 0.08747044917257683
+        }
+      },
+      "regles": {
+        "nlu": {
+          "n": 91,
+          "intent": {
+            "accuracy": 0.8901098901098901,
+            "macro_f1": 0.8900095900798429,
+            "macro_recall": 0.9025044091710758,
+            "per_class": {
+              "reservation": {
+                "precision": 1.0,
+                "recall": 0.7407407407407407,
+                "f1": 0.851063829787234,
+                "support": 27
+              },
+              "devis": {
+                "precision": 0.8571428571428571,
+                "recall": 0.96,
+                "f1": 0.9056603773584904,
+                "support": 25
+              },
+              "modification": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 13
+              },
+              "incident": {
+                "precision": 1.0,
+                "recall": 0.7142857142857143,
+                "f1": 0.8333333333333333,
+                "support": 7
+              },
+              "reclamation": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 10
+              },
+              "information": {
+                "precision": 0.6,
+                "recall": 1.0,
+                "f1": 0.7499999999999999,
+                "support": 9
+              }
+            },
+            "n": 91
+          },
+          "entities": {
+            "per_type": {
+              "date": {
+                "precision": 0.9661016949152542,
+                "recall": 0.9421487603305785,
+                "f1": 0.9539748953974895,
+                "support": 121
+              },
+              "lieu": {
+                "precision": 0.9642857142857143,
+                "recall": 1.0,
+                "f1": 0.9818181818181818,
+                "support": 108
+              },
+              "montant": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 100
+              },
+              "passagers": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 32
+              },
+              "reference": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 31
+              },
+              "vehicule": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 52
+              }
+            },
+            "micro": {
+              "precision": 0.9820224719101124,
+              "recall": 0.9842342342342343,
+              "f1": 0.9831271091113611,
+              "support": 444
+            }
+          },
+          "critical": {
+            "predicted": 330,
+            "wrong": 7,
+            "error_rate": 0.021212121212121213,
+            "missed": 7,
+            "miss_rate": 0.02127659574468085
+          },
+          "crm_field_recall": 0.983451536643026
+        },
+        "contract": {
+          "n": 96,
+          "valid": 1.0,
+          "completeness": 1.0,
+          "low_confidence_rate": 0.28125,
+          "low_confidence_flagged": 1.0,
+          "errors_caught": 1.0,
+          "calls_with_critical_error": 7,
+          "unanalyzable_detected": 1.0,
+          "outcome_accuracy": 0.967032967032967,
+          "sentiment_accuracy": 1.0,
+          "written": {
+            "written": 223,
+            "wrong": 0,
+            "error_rate": 0.0,
+            "auto_write_rate": 0.7582417582417582
+          }
+        },
+        "scoring": {
+          "n": 91,
+          "kappa_model_vs_experts": 0.8812217194570136,
+          "kappa_inter_experts": 0.8411267871466994,
+          "spearman_model_vs_experts": 0.8915866994234763,
+          "conversion": {
+            "n": 65,
+            "auc": 0.9105392156862745,
+            "brier": 0.0915419076923077,
+            "buckets": [
+              {
+                "bucket": 1,
+                "score_min": 0.047,
+                "score_max": 0.378,
+                "n": 13,
+                "rate": 0.15384615384615385
+              },
+              {
+                "bucket": 2,
+                "score_min": 0.378,
+                "score_max": 0.786,
+                "n": 13,
+                "rate": 0.7692307692307693
+              },
+              {
+                "bucket": 3,
+                "score_min": 0.786,
+                "score_max": 0.891,
+                "n": 13,
+                "rate": 0.7692307692307693
+              },
+              {
+                "bucket": 4,
+                "score_min": 0.891,
+                "score_max": 0.961,
+                "n": 13,
+                "rate": 1.0
+              },
+              {
+                "bucket": 5,
+                "score_min": 0.961,
+                "score_max": 0.982,
+                "n": 13,
+                "rate": 1.0
+              }
+            ],
+            "spearman_buckets": 0.9486832980505138
+          }
+        }
+      },
+      "modele": {
+        "nlu": {
+          "n": 91,
+          "intent": {
+            "accuracy": 0.9560439560439561,
+            "macro_f1": 0.974320987654321,
+            "macro_recall": 0.974320987654321,
+            "per_class": {
+              "reservation": {
+                "precision": 0.9259259259259259,
+                "recall": 0.9259259259259259,
+                "f1": 0.9259259259259259,
+                "support": 27
+              },
+              "devis": {
+                "precision": 0.92,
+                "recall": 0.92,
+                "f1": 0.92,
+                "support": 25
+              },
+              "modification": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 13
+              },
+              "incident": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 7
+              },
+              "reclamation": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 10
+              },
+              "information": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 9
+              }
+            },
+            "n": 91
+          },
+          "entities": {
+            "per_type": {
+              "date": {
+                "precision": 0.9661016949152542,
+                "recall": 0.9421487603305785,
+                "f1": 0.9539748953974895,
+                "support": 121
+              },
+              "lieu": {
+                "precision": 0.9642857142857143,
+                "recall": 1.0,
+                "f1": 0.9818181818181818,
+                "support": 108
+              },
+              "montant": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 100
+              },
+              "passagers": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 32
+              },
+              "reference": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 31
+              },
+              "vehicule": {
+                "precision": 1.0,
+                "recall": 1.0,
+                "f1": 1.0,
+                "support": 52
+              }
+            },
+            "micro": {
+              "precision": 0.9820224719101124,
+              "recall": 0.9842342342342343,
+              "f1": 0.9831271091113611,
+              "support": 444
+            }
+          },
+          "critical": {
+            "predicted": 330,
+            "wrong": 8,
+            "error_rate": 0.024242424242424242,
+            "missed": 7,
+            "miss_rate": 0.02127659574468085
+          },
+          "crm_field_recall": 0.983451536643026
+        },
+        "contract": {
+          "n": 96,
+          "valid": 1.0,
+          "completeness": 1.0,
+          "low_confidence_rate": 0.13541666666666666,
+          "low_confidence_flagged": 1.0,
+          "errors_caught": 1.0,
+          "calls_with_critical_error": 8,
+          "unanalyzable_detected": 1.0,
+          "outcome_accuracy": 1.0,
+          "sentiment_accuracy": 1.0,
+          "written": {
+            "written": 257,
+            "wrong": 0,
+            "error_rate": 0.0,
+            "auto_write_rate": 0.9120879120879121
+          }
+        },
+        "scoring": {
+          "n": 91,
+          "kappa_model_vs_experts": 0.9283025474919023,
+          "kappa_inter_experts": 0.8411267871466994,
+          "spearman_model_vs_experts": 0.957978506640197,
+          "conversion": {
+            "n": 65,
+            "auc": 0.9001225490196079,
+            "brier": 0.1048512,
+            "buckets": [
+              {
+                "bucket": 1,
+                "score_min": 0.168,
+                "score_max": 0.378,
+                "n": 13,
+                "rate": 0.15384615384615385
+              },
+              {
+                "bucket": 2,
+                "score_min": 0.731,
+                "score_max": 0.786,
+                "n": 13,
+                "rate": 0.7692307692307693
+              },
+              {
+                "bucket": 3,
+                "score_min": 0.786,
+                "score_max": 0.891,
+                "n": 13,
+                "rate": 0.7692307692307693
+              },
+              {
+                "bucket": 4,
+                "score_min": 0.891,
+                "score_max": 0.961,
+                "n": 13,
+                "rate": 1.0
+              },
+              {
+                "bucket": 5,
+                "score_min": 0.961,
+                "score_max": 0.982,
+                "n": 13,
+                "rate": 1.0
+              }
+            ],
+            "spearman_buckets": 0.9486832980505138
+          }
+        }
+      }
+    },
+    "by_difficulty": {
+      "ambigue": {
+        "sans_ia": 0.0,
+        "regles": 0.5,
+        "modele": 1.0,
+        "n": 2
+      },
+      "autre_agence": {
+        "sans_ia": 0.5,
+        "regles": 0.5,
+        "modele": 0.75,
+        "n": 4
+      },
+      "correction": {
+        "sans_ia": 0.0,
+        "regles": 1.0,
+        "modele": 1.0,
+        "n": 4
+      },
+      "date_relative": {
+        "sans_ia": 0.0,
+        "regles": 1.0,
+        "modele": 1.0,
+        "n": 2
+      },
+      "duree": {
+        "sans_ia": 0.0,
+        "regles": 1.0,
+        "modele": 1.0,
+        "n": 3
+      },
+      "indirecte": {
+        "sans_ia": 0.2608695652173913,
+        "regles": 0.6956521739130435,
+        "modele": 1.0,
+        "n": 23
+      },
+      "inexploitable": {
+        "sans_ia": null,
+        "regles": null,
+        "modele": null,
+        "n": 5
+      },
+      "standard": {
+        "sans_ia": 0.4339622641509434,
+        "regles": 1.0,
+        "modele": 0.9433962264150944,
+        "n": 53
+      }
+    },
+    "robustness": [
+      {
+        "noise_wer": 0.0,
+        "measured_wer": 0.0,
+        "intent_accuracy": 0.9560439560439561,
+        "critical_error_rate": 0.024242424242424242,
+        "critical_miss_rate": 0.02127659574468085,
+        "low_confidence_rate": 0.13541666666666666,
+        "auto_write_rate": 0.9120879120879121,
+        "written_critical_error_rate": 0.0,
+        "written_values": 257
+      },
+      {
+        "noise_wer": 0.1,
+        "measured_wer": 0.08953125,
+        "intent_accuracy": 0.9340659340659341,
+        "critical_error_rate": 0.10652920962199312,
+        "critical_miss_rate": 0.1458966565349544,
+        "low_confidence_rate": 0.11458333333333333,
+        "auto_write_rate": 0.9340659340659341,
+        "written_critical_error_rate": 0.0196078431372549,
+        "written_values": 102
+      },
+      {
+        "noise_wer": 0.2,
+        "measured_wer": 0.18046875,
+        "intent_accuracy": 0.9340659340659341,
+        "critical_error_rate": 0.24279835390946503,
+        "critical_miss_rate": 0.2857142857142857,
+        "low_confidence_rate": 0.20833333333333334,
+        "auto_write_rate": 0.8351648351648352,
+        "written_critical_error_rate": 0.030303030303030304,
+        "written_values": 33
+      },
+      {
+        "noise_wer": 0.3,
+        "measured_wer": 0.2605104166666667,
+        "intent_accuracy": 0.9010989010989011,
+        "critical_error_rate": 0.3253588516746411,
+        "critical_miss_rate": 0.39209726443769,
+        "low_confidence_rate": 0.6875,
+        "auto_write_rate": 0.32967032967032966,
+        "written_critical_error_rate": 0.0,
+        "written_values": 6
+      }
+    ],
+    "acceptance": [
+      {
+        "key": "completeness",
+        "label": "Complétude des champs obligatoires (appels analysables)",
+        "target": "≥ 95 %",
+        "value": 1.0,
+        "met": true
+      },
+      {
+        "key": "critical_error_rate",
+        "label": "Erreurs critiques sur dates, lieux, montants",
+        "target": "≤ 5 %",
+        "value": 0.024242424242424242,
+        "met": true
+      },
+      {
+        "key": "low_confidence_flagged",
+        "label": "Faibles confiances signalées avec une action",
+        "target": "100 %",
+        "value": 1.0,
+        "met": true
+      },
+      {
+        "key": "valid",
+        "label": "Validité du contrat (schéma + pack métier)",
+        "target": "100 %",
+        "value": 1.0,
+        "met": true
+      },
+      {
+        "key": "written_error_20",
+        "label": "Erreurs critiques écrites dans le CRM à 20 % de WER simulé",
+        "target": "≤ 5 %",
+        "value": 0.030303030303030304,
+        "met": true
+      }
+    ]
+  },
+  "benchmark": {
+    "calls": 96,
+    "repeats": 3,
+    "environment": {
+      "python": "3.12.13",
+      "platform": "macOS-26.5.2-arm64-arm-64bit",
+      "machine": "arm64"
+    },
+    "latency_ms": {
+      "total": {
+        "p50": 2.8781669680029154,
+        "p95": 3.9080027316231276,
+        "max": 4.664417007006705
+      },
+      "asr": {
+        "p50": 0.0,
+        "p95": 0.0
+      },
+      "diarization": {
+        "p50": 0.0,
+        "p95": 0.0
+      },
+      "nlu": {
+        "p50": 1.0,
+        "p95": 2.0
+      },
+      "summary": {
+        "p50": 0.0,
+        "p95": 0.0
+      },
+      "scoring": {
+        "p50": 0.0,
+        "p95": 0.0
+      }
+    },
+    "throughput_calls_per_second": 388.13268570080504,
+    "audio_minutes_per_call": 0.5504062499999992,
+    "eur_per_audio_minute": 0.0,
+    "targets": {
+      "latency_p95_ms": {
+        "target": 120000,
+        "met": true
+      },
+      "eur_per_audio_minute": {
+        "target": 0.2,
+        "met": true
+      }
+    }
+  }
+}

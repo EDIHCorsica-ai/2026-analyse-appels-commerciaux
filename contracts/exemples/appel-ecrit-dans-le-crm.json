@@ -1,0 +1,439 @@
+{
+  "schema_version": "1.0.0",
+  "metadata": {
+    "call_id": "call_c7bdc24cbc11f2564caf",
+    "lead_id": "lead_b513d1bf7b88b5ddef9b",
+    "agent_id": "agent_c6881df31ca21f416996",
+    "direction": "inbound",
+    "channel": "phone",
+    "language": "fr-FR",
+    "started_at": "2026-05-17T10:50:00+02:00",
+    "ended_at": "2026-05-17T10:50:52+02:00",
+    "duration_seconds": 52,
+    "analyzed_at": "2026-11-03T20:29:55+00:00",
+    "source": "synthetic"
+  },
+  "transcription": {
+    "status": "ok",
+    "raw_text": "Exemple Location bonjour, [NOM] à l'appareil, que puis-je pour vous ? Bonjour, je voudrais louer une citadine du 3 au 7 juin. Très bien. Vous la récupéreriez dans quelle agence ? Je la récupère à l'agence de la gare et je la rends à la gare. Combien serez-vous ? Nous serons 5 personnes. J'ai un budget de deux cents euros maximum. Pour ces dates, ça vous fera 170 euros au total, assurance de base comprise. Je peux avoir votre nom et un numéro pour vous joindre ? Oui, je m'appelle [NOM], mon numéro c'est le [TELEPHONE]. Parfait, je la prends. C'est noté, votre réservation est confirmée, la référence est EX-73744. Merci beaucoup, au revoir.",
+    "segments": [
+      {
+        "index": 0,
+        "start_ms": 749,
+        "end_ms": 4831,
+        "speaker": "agent",
+        "text": "Exemple Location bonjour, [NOM] à l'appareil, que puis-je pour vous ?",
+        "confidence": 0.98
+      },
+      {
+        "index": 1,
+        "start_ms": 5151,
+        "end_ms": 8820,
+        "speaker": "client",
+        "text": "Bonjour, je voudrais louer une citadine du 3 au 7 juin.",
+        "confidence": 0.98
+      },
+      {
+        "index": 2,
+        "start_ms": 9089,
+        "end_ms": 12391,
+        "speaker": "agent",
+        "text": "Très bien. Vous la récupéreriez dans quelle agence ?",
+        "confidence": 0.98
+      },
+      {
+        "index": 3,
+        "start_ms": 12708,
+        "end_ms": 18406,
+        "speaker": "client",
+        "text": "Je la récupère à l'agence de la gare et je la rends à la gare.",
+        "confidence": 0.98
+      },
+      {
+        "index": 4,
+        "start_ms": 18983,
+        "end_ms": 20389,
+        "speaker": "agent",
+        "text": "Combien serez-vous ?",
+        "confidence": 0.98
+      },
+      {
+        "index": 5,
+        "start_ms": 21002,
+        "end_ms": 22960,
+        "speaker": "client",
+        "text": "Nous serons 5 personnes.",
+        "confidence": 0.98
+      },
+      {
+        "index": 6,
+        "start_ms": 23451,
+        "end_ms": 26365,
+        "speaker": "client",
+        "text": "J'ai un budget de deux cents euros maximum.",
+        "confidence": 0.98
+      },
+      {
+        "index": 7,
+        "start_ms": 26577,
+        "end_ms": 31909,
+        "speaker": "agent",
+        "text": "Pour ces dates, ça vous fera 170 euros au total, assurance de base comprise.",
+        "confidence": 0.98
+      },
+      {
+        "index": 8,
+        "start_ms": 32399,
+        "end_ms": 37370,
+        "speaker": "agent",
+        "text": "Je peux avoir votre nom et un numéro pour vous joindre ?",
+        "confidence": 0.98
+      },
+      {
+        "index": 9,
+        "start_ms": 37535,
+        "end_ms": 43206,
+        "speaker": "client",
+        "text": "Oui, je m'appelle [NOM], mon numéro c'est le [TELEPHONE].",
+        "confidence": 0.98
+      },
+      {
+        "index": 10,
+        "start_ms": 43672,
+        "end_ms": 45464,
+        "speaker": "client",
+        "text": "Parfait, je la prends.",
+        "confidence": 0.98
+      },
+      {
+        "index": 11,
+        "start_ms": 45866,
+        "end_ms": 49506,
+        "speaker": "agent",
+        "text": "C'est noté, votre réservation est confirmée, la référence est EX-73744.",
+        "confidence": 0.98
+      },
+      {
+        "index": 12,
+        "start_ms": 50041,
+        "end_ms": 51841,
+        "speaker": "client",
+        "text": "Merci beaucoup, au revoir.",
+        "confidence": 0.98
+      }
+    ],
+    "asr_confidence": 0.98,
+    "word_error_rate_estimated": null,
+    "pii_masked": true,
+    "pii_masked_counts": {
+      "phone": 1,
+      "email": 0,
+      "name": 2,
+      "address": 0,
+      "iban": 0,
+      "card": 0
+    },
+    "diarization": {
+      "status": "ok",
+      "method": "reference",
+      "speakers_detected": 2,
+      "confidence": 0.99,
+      "client_turns": [
+        {
+          "start_sec": 5.15,
+          "end_sec": 8.82,
+          "text": "Bonjour, je voudrais louer une citadine du 3 au 7 juin."
+        },
+        {
+          "start_sec": 12.71,
+          "end_sec": 18.41,
+          "text": "Je la récupère à l'agence de la gare et je la rends à la gare."
+        },
+        {
+          "start_sec": 21.0,
+          "end_sec": 22.96,
+          "text": "Nous serons 5 personnes."
+        },
+        {
+          "start_sec": 23.45,
+          "end_sec": 26.36,
+          "text": "J'ai un budget de deux cents euros maximum."
+        },
+        {
+          "start_sec": 37.53,
+          "end_sec": 43.21,
+          "text": "Oui, je m'appelle [NOM], mon numéro c'est le [TELEPHONE]."
+        },
+        {
+          "start_sec": 43.67,
+          "end_sec": 45.46,
+          "text": "Parfait, je la prends."
+        },
+        {
+          "start_sec": 50.04,
+          "end_sec": 51.84,
+          "text": "Merci beaucoup, au revoir."
+        }
+      ],
+      "operator_turns": [
+        {
+          "start_sec": 0.75,
+          "end_sec": 4.83,
+          "text": "Exemple Location bonjour, [NOM] à l'appareil, que puis-je pour vous ?"
+        },
+        {
+          "start_sec": 9.09,
+          "end_sec": 12.39,
+          "text": "Très bien. Vous la récupéreriez dans quelle agence ?"
+        },
+        {
+          "start_sec": 18.98,
+          "end_sec": 20.39,
+          "text": "Combien serez-vous ?"
+        },
+        {
+          "start_sec": 26.58,
+          "end_sec": 31.91,
+          "text": "Pour ces dates, ça vous fera 170 euros au total, assurance de base comprise."
+        },
+        {
+          "start_sec": 32.4,
+          "end_sec": 37.37,
+          "text": "Je peux avoir votre nom et un numéro pour vous joindre ?"
+        },
+        {
+          "start_sec": 45.87,
+          "end_sec": 49.51,
+          "text": "C'est noté, votre réservation est confirmée, la référence est EX-73744."
+        }
+      ],
+      "third_party_turns": []
+    }
+  },
+  "nlu": {
+    "status": "ok",
+    "method": "rules",
+    "primary_intent": "reservation",
+    "confidence": 0.927,
+    "intents": [
+      {
+        "label": "reservation",
+        "confidence": 0.927
+      }
+    ],
+    "entities": [
+      {
+        "type": "date",
+        "role": "pickup",
+        "raw_value": "du 3",
+        "normalized_value": "2026-06-03",
+        "confidence": 0.882,
+        "critical": true,
+        "segment_index": 1
+      },
+      {
+        "type": "date",
+        "role": "return",
+        "raw_value": "au 7 juin",
+        "normalized_value": "2026-06-07",
+        "confidence": 0.882,
+        "critical": true,
+        "segment_index": 1
+      },
+      {
+        "type": "vehicule",
+        "role": "category",
+        "raw_value": "citadine",
+        "normalized_value": "citadine",
+        "confidence": 0.902,
+        "critical": false,
+        "segment_index": 1
+      },
+      {
+        "type": "lieu",
+        "role": "pickup",
+        "raw_value": "agence de la gare",
+        "normalized_value": "GARE",
+        "confidence": 0.931,
+        "critical": true,
+        "segment_index": 3
+      },
+      {
+        "type": "lieu",
+        "role": "return",
+        "raw_value": "gare",
+        "normalized_value": "GARE",
+        "confidence": 0.931,
+        "critical": true,
+        "segment_index": 3
+      },
+      {
+        "type": "passagers",
+        "role": null,
+        "raw_value": "Nous serons 5 personnes",
+        "normalized_value": 5,
+        "confidence": 0.882,
+        "critical": false,
+        "segment_index": 5
+      },
+      {
+        "type": "montant",
+        "role": "budget",
+        "raw_value": "deux cents euros",
+        "normalized_value": 200.0,
+        "confidence": 0.833,
+        "critical": true,
+        "segment_index": 6
+      },
+      {
+        "type": "montant",
+        "role": "quoted",
+        "raw_value": "170 euros",
+        "normalized_value": 170.0,
+        "confidence": 0.882,
+        "critical": true,
+        "segment_index": 7
+      },
+      {
+        "type": "reference",
+        "role": null,
+        "raw_value": "EX-73744",
+        "normalized_value": "EX-73744",
+        "confidence": 0.911,
+        "critical": false,
+        "segment_index": 11
+      }
+    ],
+    "sentiment": "positive",
+    "sentiment_confidence": 0.73
+  },
+  "summary": {
+    "status": "ok",
+    "method": "template",
+    "customer_need": "Demande de réservation : citadine, du 03/06/2026 au 07/06/2026, départ Agence Gare, retour Agence Gare, montant annoncé 170 €, dossier EX-73744",
+    "constraints": [
+      "budget 200 €",
+      "5 passagers"
+    ],
+    "missing_information": [],
+    "next_steps": [
+      "Envoyer la confirmation de réservation"
+    ],
+    "call_outcome": "reservation_confirmee",
+    "bullets": [
+      "Demande de réservation : citadine, du 03/06/2026 au 07/06/2026, départ Agence Gare, retour Agence Gare, montant annoncé 170 €, dossier EX-73744",
+      "Issue : Réservation confirmée",
+      "Contraintes : budget 200 €, 5 passagers",
+      "Prochaine étape : Envoyer la confirmation de réservation"
+    ]
+  },
+  "scoring": {
+    "method": "heuristic",
+    "priority_score": 55,
+    "lead_quality_score": 100.0,
+    "conversion_probability": 0.982,
+    "resolution_quality": 0.95,
+    "factors": [
+      {
+        "code": "intention_commerciale",
+        "label": "Intention commerciale : demande de réservation",
+        "impact": 20.0
+      },
+      {
+        "code": "issue_reservation_confirmee",
+        "label": "Issue : réservation confirmée",
+        "impact": -20.0
+      },
+      {
+        "code": "montant_connu",
+        "label": "Budget ou montant annoncé connu",
+        "impact": 8.0
+      },
+      {
+        "code": "depart_proche",
+        "label": "Départ dans 17 jour(s)",
+        "impact": 7.0
+      }
+    ],
+    "next_best_action": {
+      "type": "confirmer_reservation",
+      "label": "Envoyer la confirmation écrite",
+      "due_in_hours": 2
+    },
+    "suggested_status": "reservation"
+  },
+  "guardrails": {
+    "analyzable": true,
+    "overall_confidence": 0.965,
+    "low_confidence": false,
+    "low_confidence_reasons": [],
+    "recommended_action": "auto_write",
+    "critical_entities": {
+      "count": 6,
+      "min_confidence": 0.833,
+      "all_above_threshold": true
+    },
+    "thresholds": {
+      "overall": 0.75,
+      "critical_entity": 0.8
+    }
+  },
+  "versioning": {
+    "pipeline_version": "1.0.0",
+    "components": {
+      "asr": "reference-transcript-1.0.0",
+      "diarization": "diarization-reference-heuristic-1.0.0",
+      "nlu": "nlu-rules-fr-1.0.0",
+      "summary": "summary-template-fr-1.0.0",
+      "scoring": "scoring-heuristic-1.0.0",
+      "prompts": "n/a",
+      "rules": "rules-fr-1.0.0",
+      "pii_masking": "pii-fr-1.0.0",
+      "domain": "exemple-location-1.0.0"
+    },
+    "processing_mode": "post_call",
+    "degraded": false,
+    "degraded_stages": [],
+    "latency_ms": {
+      "asr": 0,
+      "diarization": 0,
+      "nlu": 2,
+      "summary": 0,
+      "scoring": 0,
+      "total": 2
+    },
+    "processing_latency_ms": 2,
+    "cost": {
+      "estimated_eur": 0.0,
+      "audio_minutes": 0.867,
+      "eur_per_audio_minute": 0.0
+    },
+    "llm_usage": null
+  },
+  "crm_write_back": {
+    "status": "success",
+    "decision": "write",
+    "injected_fields": [
+      "ai_summary",
+      "ai_primary_intent",
+      "ai_sentiment",
+      "ai_priority_score",
+      "ai_score_factors",
+      "ai_next_best_action",
+      "ai_suggested_status",
+      "pickup_date",
+      "return_date",
+      "pickup_location",
+      "return_location",
+      "budget_eur",
+      "quoted_amount_eur",
+      "vehicle_category",
+      "passengers",
+      "booking_reference"
+    ],
+    "withheld_fields": [],
+    "justification": "Write-back appliqué (confiance 0.96).",
+    "crm_record_id": "lead_b513d1bf7b88b5ddef9b",
+    "written_at": "2026-11-03T20:29:55+00:00"
+  }
+}

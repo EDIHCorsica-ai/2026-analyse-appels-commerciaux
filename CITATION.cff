@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you reuse this code, please cite it as below."
+title: "EDIH Corsica.ai — 03 Sales call analysis (canon d'analyse d'appels commerciaux)"
+authors:
+  - name: "PRAGMA (YourCall)"
+  - name: "EDIH Corsica.ai"
+license: Apache-2.0
+repository-code: "https://github.com/EDIHCorsica-ai/2026-analyse-appels-commerciaux"
+version: "1.0.0"
+date-released: "2026-12-10"
+keywords:
+  - speech analytics
+  - CRM
+  - NLU
+  - EDIH
+  - Digital Europe

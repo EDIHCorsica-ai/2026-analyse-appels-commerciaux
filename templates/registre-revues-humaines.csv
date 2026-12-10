@@ -1,0 +1,3 @@
+date,call_id,raisons,action_recommandee,decision_crm,revue_par,resultat,champs_corriges,delai_minutes,commentaire
+2026-06-15,call_9b1e07c2a4f35d6e8a10,critical_entity_conflict,human_review,attach_only,agent_03,corrected,pickup_date,25,Le client a corrigé la date de départ pendant l'appel
+2026-06-15,call_51c0d8e2b7a94f1360ce,critical_entity_low_confidence,human_review,attach_only,agent_01,validated,,10,Date relative (samedi prochain) confirmée

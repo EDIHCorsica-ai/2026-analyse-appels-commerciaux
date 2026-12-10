@@ -1,0 +1,156 @@
+{
+  "domain_version": "exemple-location-1.0.0",
+  "name": "Location de véhicules — entreprise fictive",
+  "company": "Exemple Location",
+  "description": "Pack métier d'exemple. Toutes les valeurs (agences, catégories, indices, pondérations) sont fictives et illustratives. Les indices sont écrits sous forme repliée (minuscules, sans accents, apostrophes remplacées par des espaces) ; un astérisque final signifie « préfixe » (rend* = rendre, rends, rendrai…).",
+  "intents": [
+    { "code": "reservation", "label": "Demande de réservation", "sales": true },
+    { "code": "devis", "label": "Demande de devis ou de tarif", "sales": true },
+    { "code": "modification", "label": "Modification ou prolongation d'une location", "sales": true },
+    { "code": "incident", "label": "Panne, accident ou sinistre", "sales": false },
+    { "code": "reclamation", "label": "Réclamation ou litige", "sales": false },
+    { "code": "information", "label": "Demande d'information", "sales": false }
+  ],
+  "fallback_intent": "information",
+  "intent_cues": {
+    "reservation": [["reserver", 2.0], ["je voudrais louer", 2.5], ["louer une voiture", 2.5], ["louer un vehicule", 2.5], ["je cherche une voiture", 2.0], ["disponible", 1.0], ["je la prends", 2.0], ["je vais la prendre", 2.0]],
+    "devis": [["devis", 2.5], ["tarif*", 1.8], ["combien", 1.6], ["prix", 1.4], ["ca coute", 1.6], ["ca couterait", 1.6]],
+    "modification": [["prolong*", 2.5], ["modifier", 2.0], ["decaler", 1.8], ["jours de plus", 1.8], ["garder la voiture", 2.0], ["changer la date", 2.0]],
+    "incident": [["panne", 2.5], ["demarre plus", 2.5], ["accident", 2.5], ["creve*", 2.5], ["crevaison", 2.5], ["voyant", 1.8], ["depanneuse", 2.0], ["sinistre", 2.0]],
+    "reclamation": [["reclamation", 2.5], ["pas normal", 1.8], ["rembours*", 1.8], ["preleve", 2.0], ["facture", 1.0], ["inadmissible", 2.0], ["litige", 2.0]],
+    "information": [["horaires", 2.0], ["ouvert*", 1.2], ["conditions", 1.2], ["permis", 1.0], ["age minimum", 1.5], ["adresse", 1.2]]
+  },
+  "negative_cues": {
+    "reservation": [["j ai une reservation", 2.5], ["ma reservation", 1.5]]
+  },
+  "entity_types": [
+    { "code": "date", "label": "Date", "critical": true, "roles": ["pickup", "return", "callback", null] },
+    { "code": "lieu", "label": "Lieu", "critical": true, "roles": ["pickup", "return", null] },
+    { "code": "montant", "label": "Montant", "critical": true, "roles": ["budget", "quoted", "disputed", null] },
+    { "code": "vehicule", "label": "Catégorie de véhicule", "critical": false, "roles": ["category"] },
+    { "code": "passagers", "label": "Nombre de passagers", "critical": false, "roles": [null] },
+    { "code": "reference", "label": "Référence de dossier", "critical": false, "roles": [null] }
+  ],
+  "role_cues": {
+    "date": {
+      "pickup": ["a partir du", "des le", "recuper*", "prendre la voiture", "depart", "arriv*"],
+      "return": ["jusqu au", "rend*", "retour", "ramen*", "restitu*", "depos*"],
+      "callback": ["rappel*", "recontact*"]
+    },
+    "lieu": {
+      "pickup": ["recuper*", "prendr*", "prends", "depart", "retir*"],
+      "return": ["rend*", "ramen*", "depos*", "retour", "restitu*"]
+    },
+    "montant": {
+      "budget": ["budget", "maximum", "pas plus de", "autour de", "environ", "moins de"],
+      "quoted": ["ca fait", "ca fera", "ca vous fera", "cela fera", "au total", "le tarif", "je peux vous proposer", "pour un total", "ca revient"],
+      "disputed": ["preleve", "debite", "facture", "rembours*", "en trop"]
+    }
+  },
+  "ordered_roles": { "date": ["pickup", "return"], "lieu": ["pickup", "return"] },
+  "speaker_default_roles": { "montant": { "agent": "quoted", "client": "budget" } },
+  "places": [
+    { "code": "CENTRE", "label": "Agence Centre-ville", "aliases": ["centre ville", "agence du centre", "en ville"] },
+    { "code": "GARE", "label": "Agence Gare", "aliases": ["gare", "agence de la gare"] },
+    { "code": "AEROPORT", "label": "Agence Aéroport", "aliases": ["aeroport", "aerogare"] },
+    { "code": "PORT", "label": "Agence Port", "aliases": ["port", "gare maritime", "terminal ferry"] }
+  ],
+  "vehicle_categories": [
+    { "code": "citadine", "label": "Citadine", "aliases": ["citadine", "petite voiture"] },
+    { "code": "compacte", "label": "Compacte", "aliases": ["compacte", "voiture compacte"] },
+    { "code": "berline", "label": "Berline", "aliases": ["berline", "grande voiture"] },
+    { "code": "suv", "label": "SUV", "aliases": ["suv", "4x4"] },
+    { "code": "monospace", "label": "Monospace 7 places", "aliases": ["monospace", "7 places", "sept places"] },
+    { "code": "utilitaire", "label": "Utilitaire", "aliases": ["utilitaire", "camionnette", "fourgon"] }
+  ],
+  "reference_pattern": "\\bEX[- ]?(\\d{5})\\b",
+  "reference_format": "EX-{digits}",
+  "outcomes": [
+    { "code": "reservation_confirmee", "label": "Réservation confirmée", "next_step": "Envoyer la confirmation de réservation" },
+    { "code": "devis_envoye", "label": "Devis envoyé", "next_step": "Relancer le client sur le devis sous 48 h" },
+    { "code": "rappel_planifie", "label": "Rappel planifié", "next_step": "Rappeler le client au moment convenu" },
+    { "code": "incident_pris_en_charge", "label": "Incident pris en charge", "next_step": "Suivre l'intervention et tenir le client informé" },
+    { "code": "reclamation_enregistree", "label": "Réclamation enregistrée", "next_step": "Traiter la réclamation et répondre au client" },
+    { "code": "information_donnee", "label": "Information donnée", "next_step": "Aucune action requise" },
+    { "code": "sans_suite", "label": "Sans suite", "next_step": "Clore la demande ou proposer une alternative" }
+  ],
+  "outcome_cues": {
+    "reservation_confirmee": ["reservation est confirmee", "je vous confirme la reservation", "c est confirme"],
+    "devis_envoye": ["vous envoie le devis", "envoie le devis", "devis par mail"],
+    "incident_pris_en_charge": ["depanneuse", "vehicule de remplacement", "assistance arrive"],
+    "reclamation_enregistree": ["j enregistre votre reclamation", "je transmets au service", "je fais remonter"],
+    "rappel_planifie": ["je vous rappelle", "on vous rappelle", "vous rappeler"],
+    "information_donnee": ["nous sommes ouverts", "c est possible", "oui vous pouvez", "il faut avoir"]
+  },
+  "outcome_priority": ["reservation_confirmee", "devis_envoye", "incident_pris_en_charge", "reclamation_enregistree", "rappel_planifie", "information_donnee"],
+  "default_outcome": { "information": "information_donnee", "*": "sans_suite" },
+  "required_information": {
+    "reservation": ["date/pickup", "date/return", "lieu/pickup", "vehicule/category"],
+    "devis": ["date/pickup", "date/return", "vehicule/category"],
+    "modification": ["reference", "date/return"],
+    "incident": ["reference"],
+    "reclamation": ["reference"],
+    "information": []
+  },
+  "information_labels": {
+    "date/pickup": "date de départ",
+    "date/return": "date de retour",
+    "lieu/pickup": "agence de départ",
+    "lieu/return": "agence de retour",
+    "vehicule/category": "catégorie de véhicule",
+    "montant/budget": "budget",
+    "passagers": "nombre de passagers",
+    "reference": "référence du dossier"
+  },
+  "crm_fields": [
+    { "field": "pickup_date", "entity": "date", "role": "pickup" },
+    { "field": "return_date", "entity": "date", "role": "return" },
+    { "field": "pickup_location", "entity": "lieu", "role": "pickup" },
+    { "field": "return_location", "entity": "lieu", "role": "return" },
+    { "field": "budget_eur", "entity": "montant", "role": "budget" },
+    { "field": "quoted_amount_eur", "entity": "montant", "role": "quoted" },
+    { "field": "vehicle_category", "entity": "vehicule", "role": "category" },
+    { "field": "passengers", "entity": "passagers", "role": null },
+    { "field": "booking_reference", "entity": "reference", "role": null }
+  ],
+  "date_order": [["pickup_date", "return_date"]],
+  "lead_statuses": ["nouveau", "contacte", "qualifie", "devis_envoye", "reservation", "perdu"],
+  "final_statuses": ["reservation", "perdu"],
+  "scoring": {
+    "base": { "inbound": 40, "outbound": 30 },
+    "sales_intent": 20,
+    "service_intent": -15,
+    "pickup_within_days": [[14, 15], [45, 7]],
+    "amount_known": 8,
+    "missing_information_each": -4,
+    "missing_information_max": 3,
+    "negative_sentiment": -6,
+    "previous_calls": 5,
+    "outcome_priority": { "devis_envoye": 10, "rappel_planifie": 12, "reservation_confirmee": -20, "sans_suite": -12 },
+    "conversion_logit": {
+      "intercept": -1.0, "sales_intent": 1.2, "service_intent": -2.5, "pickup_soon": 0.8, "amount_known": 0.5,
+      "negative_sentiment": -0.8, "missing_information_each": -0.3,
+      "outcome": { "reservation_confirmee": 2.5, "devis_envoye": 0.6, "rappel_planifie": 0.4, "sans_suite": -2.0 }
+    },
+    "outcome_resolution": {
+      "reservation_confirmee": 0.95, "devis_envoye": 0.8, "rappel_planifie": 0.6, "incident_pris_en_charge": 0.85,
+      "reclamation_enregistree": 0.7, "information_donnee": 0.9, "sans_suite": 0.3
+    },
+    "status_by_outcome": { "reservation_confirmee": "reservation", "devis_envoye": "devis_envoye", "rappel_planifie": "contacte" },
+    "qualified_status": "qualifie"
+  },
+  "next_best_actions": {
+    "types": ["rappel", "envoyer_devis", "demander_informations", "confirmer_reservation", "escalader_manager", "aucune"],
+    "by_outcome": {
+      "devis_envoye": { "type": "rappel", "label": "Relancer le client sur le devis", "due_in_hours": 48 },
+      "rappel_planifie": { "type": "rappel", "label": "Rappeler le client comme convenu", "due_in_hours": 24 },
+      "reservation_confirmee": { "type": "confirmer_reservation", "label": "Envoyer la confirmation écrite", "due_in_hours": 2 },
+      "incident_pris_en_charge": { "type": "rappel", "label": "Vérifier que l'intervention a eu lieu", "due_in_hours": 4 },
+      "reclamation_enregistree": { "type": "escalader_manager", "label": "Transmettre la réclamation au responsable", "due_in_hours": 24 },
+      "information_donnee": { "type": "aucune", "label": "Aucune action", "due_in_hours": null },
+      "sans_suite": { "type": "aucune", "label": "Aucune action", "due_in_hours": null }
+    },
+    "missing_information": { "type": "demander_informations", "label": "Rappeler pour compléter : {missing}", "due_in_hours": 24 },
+    "negative_service": { "type": "escalader_manager", "label": "Client mécontent : escalader au responsable", "due_in_hours": 4 }
+  }
+}

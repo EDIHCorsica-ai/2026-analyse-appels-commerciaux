@@ -1,0 +1,9 @@
+Canon d'analyse d'appels commerciaux
+Copyright 2026 PRAGMA (YourCall)
+
+Ce logiciel a été réalisé dans le cadre du programme « Test before invest » (WP3)
+de l'EDIH Corsica.ai. Il est distribué sous licence Apache 2.0 (voir LICENSE).
+
+Le corpus fourni (data/synthetic) est entièrement fictif : personnes, numéros de
+téléphone (plage réservée à la fiction 06 39 98 xx xx), adresses e-mail
+(example.com), références et entreprise (« Exemple Location ») sont inventés.

@@ -1,0 +1,39 @@
+[project]
+name = "canon-analyse-appels"
+version = "1.0.0"
+description = "Canon de code public : pipeline de référence pour l'analyse d'appels commerciaux (contrat de sortie JSON, évaluation sur données synthétiques, journaux et versioning)"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "PRAGMA (YourCall)" }]
+requires-python = ">=3.12"
+dependencies = [
+  "jsonschema>=4.23",
+  "rfc3339-validator>=0.1.4",
+]
+
+[project.scripts]
+canon-appels = "canon_appels.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.3", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/canon_appels"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 125
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+ignore = ["E501", "SIM108", "SIM905"]  # listes de mots plus lisibles en .split()
